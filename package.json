@@ -1,0 +1,14 @@
+{
+  "name": "mastra-redis-streams-nack-zero-backoff-repro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "repro": "node reproduce.mjs"
+  },
+  "dependencies": {
+    "@mastra/core": "1.89.0",
+    "@mastra/redis-streams": "0.10.0",
+    "zod": "3.25.76"
+  }
+}
